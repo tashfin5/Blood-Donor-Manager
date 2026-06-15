@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update Donor Details"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#B22222"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <EditText
+        android:id="@+id/etEditName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Name"
+        android:inputType="textPersonName|textCapWords"
+        android:textColor="#000000"
+        android:textColorHint="#888888"
+        android:background="@android:drawable/editbox_background"
+        android:paddingStart="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etEditPhone"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Phone Number"
+        android:inputType="phone"
+        android:textColor="#000000"
+        android:textColorHint="#888888"
+        android:background="@android:drawable/editbox_background"
+        android:paddingStart="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etEditLocation"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Location"
+        android:inputType="textCapWords"
+        android:textColor="#000000"
+        android:textColorHint="#888888"
+        android:background="@android:drawable/editbox_background"
+        android:paddingStart="12dp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Blood Group:"
+        android:textColor="#000000"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerEditBlood"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@android:drawable/btn_dropdown"
+        android:layout_marginBottom="40dp"
+        android:popupBackground="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnUpdateDonor"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Update Info"
+        android:textStyle="bold"
+        android:backgroundTint="#B22222"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

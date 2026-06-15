@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Post Blood Request"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#B22222"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Blood Group Needed:"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <Spinner
+        android:id="@+id/spinnerReqBlood"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@android:drawable/btn_dropdown"
+        android:popupBackground="#FFFFFF"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etReqLocation"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Hospital / Area"
+        android:inputType="textCapWords"
+        android:textColor="#000000"
+        android:textColorHint="#888888"
+        android:background="@android:drawable/editbox_background"
+        android:paddingStart="16dp"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etReqPhone"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Contact Phone Number"
+        android:inputType="phone"
+        android:textColor="#000000"
+        android:textColorHint="#888888"
+        android:background="@android:drawable/editbox_background"
+        android:paddingStart="16dp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnPostRequest"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Post Urgent Request"
+        android:backgroundTint="#B22222"
+        android:textStyle="bold" />
+
+</LinearLayout>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Blood Donor Manager</string>
+    <string name="login_title">Member Login</string>
+    <string name="signup_title">Create Account</string>
+</resources>
